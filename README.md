@@ -30,16 +30,22 @@
   <img src="https://skillicons.dev/icons?i=git" width="48" height="48" title="Git" alt="Git" />
   <img src="https://skillicons.dev/icons?i=github" width="48" height="48" title="GitHub" alt="GitHub" />
   <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" title="VS Code" alt="VS Code" />
+  <img src="https://skillicons.dev/icons?i=php" width="48" height="48" title="PHP" alt="PHP" />
+  <img src="https://skillicons.dev/icons?i=ruby" width="48" height="48" title="Ruby" alt="Ruby" />
+  <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" title="TypeScript" alt="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=r" width="48" height="48" title="R" alt="R" />
+  <img src="https://skillicons.dev/icons?i=blender" width="48" height="48" title="Blender" alt="Blender" />
+  <img src="https://skillicons.dev/icons?i=julia" width="48" height="48" title="Julia" alt="Julia" />
+  <img src="https://skillicons.dev/icons?i=c" width="48" height="48" title="C" alt="C" />
+  <img src="https://skillicons.dev/icons?i=go" width="48" height="48" title="Go" alt="Go" />
+  <img src="https://skillicons.dev/icons?i=swift" width="48" height="48" title="Swift" alt="Swift" />
+  <img src="https://skillicons.dev/icons?i=cs" width="48" height="48" title="C#" alt="C#" />
+  <img src="https://skillicons.dev/icons?i=powershell" width="48" height="48" title="PowerShell" alt="PowerShell" />
+  <img src="https://skillicons.dev/icons?i=bash" width="48" height="48" title="Bash" alt="Bash" />
+  <img src="https://img.shields.io/badge/SQL-243B55?style=for-the-badge" height="48" title="SQL" alt="SQL" />
+  <img src="https://img.shields.io/badge/Assembly-243B55?style=for-the-badge" height="48" title="Assembly" alt="Assembly" />
+  <img src="https://img.shields.io/badge/Objective--C-243B55?style=for-the-badge" height="48" title="Objective-C" alt="Objective-C" />
 </p>
-
-### Featured Projects
-
-| Project | Description |
-|---|---|
-| [WebsiteTest](https://github.com/Noctyss/WebsiteTest) | Website for a friend's flower business |
-| [RiftwareV2](https://github.com/Noctyss/RiftwareV2) | Personal scripting project |
-| [Redz-Hub](https://github.com/Noctyss/Redz-Hub) | Lua-based Roblox project |
-| [Quantum-Hub](https://github.com/Noctyss/Quantum-Hub) | Experimental development project |
 
 ### GitHub Statistics
 
@@ -57,4 +63,8 @@
 
 <p align="center">
   <i>Building things, one project at a time.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=120&section=footer&animation=fadeIn" width="100%" />
 </p>
