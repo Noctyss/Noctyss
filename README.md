@@ -1,56 +1,30 @@
-# Noctyss
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=180&section=header&text=NOCTYSS&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=140&section=header&text=NOCTYSS&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="Noctyss" />
 </p>
 
 <h3 align="center">Software Engineer | Senior Developer at DLSU Manila</h3>
 
 <p align="center">
-  Building, experimenting, and developing software.
+  I work on scripting and automation, mostly as personal projects.
 </p>
 
 ---
 
-### About Me
+### Featured Projects
 
-- Software development and programming
-- Interested in scripting and automation
-- Working on personal development projects
-- Exploring new technologies and tools
+| Project | What it does |
+|---|---|
+| [XT-Hub](https://github.com/Noctyss/XT-Hub) | [one sentence: what it does and for whom] |
+| [RiftwareV2](https://github.com/Noctyss/RiftwareV2) | [one sentence: what it does, what's new in V2] |
+| [Redz-Hub](https://github.com/Noctyss/Redz-Hub) | [one sentence: what it does, and your part in it] |
+| [Quantum-Hub](https://github.com/Noctyss/Quantum-Hub) | [one sentence: what you're experimenting with] |
 
 ### Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,html,css,lua,python,js,git,github,vscode" />
-</p>
-
-### Featured Projects
-
-| Project | Description |
-|---|---|
-| [XT-Hub](https://github.com/Noctyss/XT-Hub) | Development project |
-| [RiftwareV2](https://github.com/Noctyss/RiftwareV2) | Personal scripting project |
-| [Redz-Hub](https://github.com/Noctyss/Redz-Hub) | Lua-based Roblox project |
-| [Quantum-Hub](https://github.com/Noctyss/Quantum-Hub) | Experimental development project |
-
-### GitHub Statistics
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Noctyss&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Noctyss&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,lua,js,html,css,git" alt="C++, Python, Lua, JavaScript, HTML, CSS, Git" />
 </p>
 
 ### Connect
 
-<p>
-  <a href="https://github.com/Noctyss">
-    <img src="https://img.shields.io/badge/GitHub-Noctyss-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Building things, one project at a time.</i>
-</p>
+[Email](mailto:you@example.com) · [LinkedIn](https://linkedin.com/in/your-handle)
