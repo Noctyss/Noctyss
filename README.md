@@ -42,9 +42,6 @@
   <img src="https://skillicons.dev/icons?i=cs" width="48" height="48" title="C#" alt="C#" />
   <img src="https://skillicons.dev/icons?i=powershell" width="48" height="48" title="PowerShell" alt="PowerShell" />
   <img src="https://skillicons.dev/icons?i=bash" width="48" height="48" title="Bash" alt="Bash" />
-  <img src="https://img.shields.io/badge/SQL-243B55?style=for-the-badge" height="48" title="SQL" alt="SQL" />
-  <img src="https://img.shields.io/badge/Assembly-243B55?style=for-the-badge" height="48" title="Assembly" alt="Assembly" />
-  <img src="https://img.shields.io/badge/Objective--C-243B55?style=for-the-badge" height="48" title="Objective-C" alt="Objective-C" />
 </p>
 
 ### GitHub Statistics
@@ -63,8 +60,4 @@
 
 <p align="center">
   <i>Building things, one project at a time.</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=120&section=footer&animation=fadeIn" width="100%" />
 </p>
