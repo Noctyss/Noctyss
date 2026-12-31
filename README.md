@@ -37,15 +37,16 @@
 ### GitHub Statistics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Noctyss&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Noctyss&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+  <img src="https://github-stats-extended.vercel.app/api?username=Noctyss&show_icons=true&theme=tokyonight&hide_border=true" height="165" /></p>
 
 ### Connect
 
 <p>
   <a href="https://github.com/Noctyss">
     <img src="https://img.shields.io/badge/GitHub-Noctyss-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:crimsonsserpent@gmail.com">
+    <img src="https://img.shields.io/badge/Email-crimsonsserpent%40gmail.com-181717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email crimsonsserpent@gmail.com" />
   </a>
 </p>
 
