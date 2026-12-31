@@ -4,7 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=180&section=header&text=NOCTYSS&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" />
 </p>
 
-<h3 align="center">Software Engineer | Senior Developer at DLSU Manila</h3>
+<h3 align="center">Student at DLSU Manila | Aspiring Software Engineer</h3>
 
 <p align="center">
   Building, experimenting, and developing software.
@@ -42,12 +42,8 @@
 ### Connect
 
 <p>
-  <a href="https://github.com/Noctyss">
-    <img src="https://img.shields.io/badge/GitHub-Noctyss-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:crimsonsserpent@gmail.com">
-    <img src="https://img.shields.io/badge/Email-crimsonsserpent%40gmail.com-181717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email crimsonsserpent@gmail.com" />
-  </a>
+  <a href="https://github.com/Noctyss"><img src="https://img.shields.io/badge/GitHub-Noctyss-181717?style=for-the-badge&logo=github" /></a>
+  <a href="mailto:crimsonsserpent@gmail.com"><img src="https://img.shields.io/badge/Email-crimsonsserpent%40gmail.com-181717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email crimsonsserpent@gmail.com" /></a>
 </p>
 
 ---
