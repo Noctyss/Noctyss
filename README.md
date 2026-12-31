@@ -29,7 +29,7 @@
 
 | Project | Description |
 |---|---|
-| [XT-Hub](https://github.com/Noctyss/XT-Hub) | Development project |
+| [WebsiteTest](https://github.com/Noctyss/WebsiteTest) | Website for a friend's flower business |
 | [RiftwareV2](https://github.com/Noctyss/RiftwareV2) | Personal scripting project |
 | [Redz-Hub](https://github.com/Noctyss/Redz-Hub) | Lua-based Roblox project |
 | [Quantum-Hub](https://github.com/Noctyss/Quantum-Hub) | Experimental development project |
