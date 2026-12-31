@@ -22,7 +22,16 @@
 ### Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,rust,html,css,lua,python,js,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" title="C++" alt="C++" />
+  <img src="https://skillicons.dev/icons?i=rust" width="48" height="48" title="Rust" alt="Rust" />
+  <img src="https://skillicons.dev/icons?i=html" width="48" height="48" title="HTML" alt="HTML" />
+  <img src="https://skillicons.dev/icons?i=css" width="48" height="48" title="CSS" alt="CSS" />
+  <img src="https://skillicons.dev/icons?i=lua" width="48" height="48" title="Lua" alt="Lua" />
+  <img src="https://skillicons.dev/icons?i=python" width="48" height="48" title="Python" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" title="JavaScript" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" title="Git" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" title="GitHub" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" title="VS Code" alt="VS Code" />
 </p>
 
 ### Featured Projects
