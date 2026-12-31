@@ -22,7 +22,7 @@
 ### Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=lua,python,js,html,css,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=cpp,html,css,lua,python,js,git,github,vscode" />
 </p>
 
 ### Featured Projects
