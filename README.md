@@ -1,16 +1,56 @@
-# Hello, I'm crimvyre
+# Noctyss
 
-Developer from the Philippines.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=180&section=header&text=NOCTYSS&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" />
+</p>
 
-### Languages & Technologies
-- Lua
-- Python
-- JavaScript
-- HTML & CSS
+<h3 align="center">Software Engineer | Senior Developer at DLSU Manila</h3>
 
-### Projects
-Currently working on several personal
-development projects and experiments.
+<p align="center">
+  Building, experimenting, and developing software.
+</p>
 
-### Contact
-GitHub: @Noctyss
+---
+
+### About Me
+
+- Software development and programming
+- Interested in scripting and automation
+- Working on personal development projects
+- Exploring new technologies and tools
+
+### Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=lua,python,js,html,css,git,github,vscode" />
+</p>
+
+### Featured Projects
+
+| Project | Description |
+|---|---|
+| [XT-Hub](https://github.com/Noctyss/XT-Hub) | Development project |
+| [RiftwareV2](https://github.com/Noctyss/RiftwareV2) | Personal scripting project |
+| [Redz-Hub](https://github.com/Noctyss/Redz-Hub) | Lua-based Roblox project |
+| [Quantum-Hub](https://github.com/Noctyss/Quantum-Hub) | Experimental development project |
+
+### GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Noctyss&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noctyss&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+### Connect
+
+<p>
+  <a href="https://github.com/Noctyss">
+    <img src="https://img.shields.io/badge/GitHub-Noctyss-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Building things, one project at a time.</i>
+</p>
